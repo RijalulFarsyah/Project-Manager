@@ -296,5 +296,5 @@ proman/
 - For API errors, check server terminal for detailed messages.
 
 ## Tampilan Antarmuka (UI)
-![Dashboard](dashboard.png)
-![Gantt Chart](gantt.png)
+![Dashboard](Dashboard.png)
+![Gantt Chart](Gantt.png)
