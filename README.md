@@ -297,4 +297,4 @@ proman/
 
 ## Tampilan Antarmuka (UI)
 ![Dashboard](Dashboard.png)
-![Gantt Chart](gantt.png)
+![Gantt Chart](Gantt.png)
